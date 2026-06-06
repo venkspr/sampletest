@@ -17,7 +17,7 @@
         <span class="header-date" id="liveDate"></span>
       </div>
       <h1 class="site-title">QA Jobs Board</h1>
-      <p class="site-subtitle">105 active roles matched to <strong>Darya Danilava</strong> — QA Engineer / Lead QA Analyst · Los Angeles, CA</p>
+      <p class="site-subtitle">103 active roles matched to <strong>Darya Danilava</strong> — QA Engineer / Lead QA Analyst · Los Angeles, CA</p>
       <div class="profile-pills">
         <span class="pill">6+ yrs experience</span>
         <span class="pill">Web &amp; Mobile (iOS/Android)</span>
@@ -32,41 +32,24 @@
   </header>
 
   <main class="main-content">
-    <!-- Stats Row -->
     <section class="stats-grid" aria-label="Job summary statistics">
-      <div class="stat-card">
-        <span class="stat-num" id="sTotalLive">105</span>
-        <span class="stat-label">Total matches</span>
-      </div>
-      <div class="stat-card">
-        <span class="stat-num" id="sHighLive">38</span>
-        <span class="stat-label">Strong fit (5/5)</span>
-      </div>
-      <div class="stat-card">
-        <span class="stat-num" id="sRemoteLive">71</span>
-        <span class="stat-label">Remote roles</span>
-      </div>
-      <div class="stat-card">
-        <span class="stat-num">$90k–$175k</span>
-        <span class="stat-label">Salary range</span>
-      </div>
+      <div class="stat-card"><span class="stat-num" id="sTotalLive">103</span><span class="stat-label">Total matches</span></div>
+      <div class="stat-card"><span class="stat-num" id="sHighLive">20</span><span class="stat-label">Strong fit (5/5)</span></div>
+      <div class="stat-card"><span class="stat-num" id="sRemoteLive">76</span><span class="stat-label">Remote roles</span></div>
+      <div class="stat-card"><span class="stat-num">$90k–$175k</span><span class="stat-label">Salary range</span></div>
     </section>
 
-    <!-- Controls -->
     <section class="controls-bar" aria-label="Filter and search controls">
       <div class="search-wrap">
-        <svg class="search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-          <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.5"/>
-          <path d="M13.5 13.5L17 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-        </svg>
-        <input type="text" id="srch" class="search-input" placeholder="Search company, role, skill, domain…" aria-label="Search jobs" />
+        <svg class="search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.5"/><path d="M13.5 13.5L17 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <input type="text" id="srch" class="search-input" placeholder="Search company, role, description, domain…" aria-label="Search jobs" />
         <button class="clear-btn" id="clearSearch" aria-label="Clear search" style="display:none">✕</button>
       </div>
       <select id="fitF" class="filter-select" aria-label="Filter by fit level">
         <option value="">All fit levels</option>
-        <option value="5">⬤⬤⬤⬤⬤ Strong fit (5/5)</option>
-        <option value="4">⬤⬤⬤⬤○ Good fit (4/5)</option>
-        <option value="3">⬤⬤⬤○○ Decent fit (3/5)</option>
+        <option value="5">Strong fit (5/5)</option>
+        <option value="4">Good fit (4/5)</option>
+        <option value="3">Decent fit (3/5)</option>
       </select>
       <select id="wrkF" class="filter-select" aria-label="Filter by work type">
         <option value="">All work types</option>
@@ -83,16 +66,14 @@
         <option value="Tech">Tech</option>
         <option value="Media">Media</option>
       </select>
-      <button class="reset-btn" id="resetFilters" aria-label="Reset all filters">Reset</button>
+      <button class="reset-btn" id="resetFilters">Reset</button>
     </section>
 
-    <!-- Results count -->
     <div class="results-meta">
-      <span id="resultsCount">Showing 105 jobs</span>
+      <span id="resultsCount">Showing 103 jobs</span>
       <span class="sort-hint">Click column headers to sort</span>
     </div>
 
-    <!-- Table -->
     <div class="table-wrap" role="region" aria-label="Job listings table" tabindex="0">
       <table id="jobTbl" aria-live="polite">
         <thead>
@@ -100,6 +81,8 @@
             <th class="th-fit sortable active-sort desc" data-col="fit" scope="col" tabindex="0" aria-sort="descending">Fit</th>
             <th class="sortable" data-col="company" scope="col" tabindex="0">Company</th>
             <th class="sortable" data-col="role" scope="col" tabindex="0">Role</th>
+            <th class="th-reqid" data-col="reqId" scope="col">Req ID</th>
+            <th class="th-desc" scope="col">Description</th>
             <th class="sortable" data-col="domain" scope="col" tabindex="0">Domain</th>
             <th class="sortable" data-col="work" scope="col" tabindex="0">Work type</th>
             <th class="sortable" data-col="salLow" scope="col" tabindex="0">Salary</th>
@@ -111,10 +94,8 @@
       </table>
     </div>
 
-    <!-- Pagination -->
     <nav class="pagination" id="pgCtrl" aria-label="Pagination"></nav>
 
-    <!-- Legend -->
     <section class="legend" aria-label="Score and badge legend">
       <div class="legend-section">
         <h3>Fit score</h3>
@@ -139,7 +120,7 @@
   </main>
 
   <footer class="site-footer">
-    <p>Generated Jun 2026 · 105 roles matched to Darya Danilava's QA profile · Data from LinkedIn, Indeed, Glassdoor, Built In, Lever, Greenhouse</p>
+    <p>Generated Jun 2026 · 103 roles matched to Darya Danilava's QA profile · Data from LinkedIn, Indeed, Glassdoor, Built In, Lever, Greenhouse</p>
   </footer>
 
   <script src="data.js"></script>
